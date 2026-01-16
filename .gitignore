@@ -23,4 +23,27 @@ application.properties
 *.ear
 *.zip
 *.tar.gz
+*.rar# Maven
+target/
+bin/
+
+# IDE Files
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
+
+# Configuration sensible
+application.properties
+
+# Fichiers compilés
+*.class
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
 *.rar
